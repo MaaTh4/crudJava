@@ -1,0 +1,11 @@
+org\example\crud\web\UserController.class
+org\example\crud\UserService.class
+org\example\crud\web\UserController$1.class
+org\example\crud\web\UserController$UserDto.class
+org\example\crud\Application.class
+org\example\crud\UserRepository.class
+org\example\crud\InMemoryUserRepository.class
+org\example\crud\exception\EntityNotFoundException.class
+org\example\crud\UserRecord.class
+org\example\crud\exception\DuplicateEntityException.class
+org\example\crud\exception\ValidationException.class

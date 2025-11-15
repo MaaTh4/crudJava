@@ -1,0 +1,7 @@
+crud\UsersPage.class
+crud\CrudApplicationTests.class
+crud\UserServiceTest.class
+crud\UserControllerTest.class
+crud\UserControllerIT.class
+crud\UserE2ETest.class
+crud\UserFuzzTest.class
